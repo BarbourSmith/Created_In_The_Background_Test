@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3571,
-      "y": 0.4958,
+      "x": 0.3618,
+      "y": 0.5042,
       "uniqueID": "id-4",
       "name": "50mm Test Circle",
       "topLevel": false,
@@ -67,7 +67,7 @@
             },
             {
               "name": "Cut Through",
-              "ioValue": 0
+              "ioValue": 2
             },
             {
               "name": "Part Name",
